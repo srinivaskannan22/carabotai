@@ -10,3 +10,4 @@ wheels/
 .venv
 
 /Users/bootlabs/carabot_project/bootlabs-ai-397504-23ec086067ef.json
+.env
